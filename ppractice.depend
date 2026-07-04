@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1782839290 source:c:\users\cifro\documents\ppractice\main.cpp
+	<iostream>
+	<fstream>
+	<vector>
+	<iomanip>
+
+1782839292 source:c:\users\huawei\documents\ppractice\main.cpp
+	<iostream>
+	<fstream>
+	<vector>
+	<iomanip>
+
